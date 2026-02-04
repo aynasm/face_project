@@ -1,0 +1,19 @@
+Результаты обучения
+========================================
+
+CrossEntropy Model:
+  Final Train Accuracy: 95.42%
+  Final Val Accuracy:   90.42%
+
+ArcFace Model:
+  Final Train Accuracy: 12.56%
+  Final Val Accuracy:   16.09%
+  Improvement:          -74.33%
+
+Hyperparameters:
+  Embedding Size: 128
+  Num Classes:    7
+  Batch Size:     32
+  Learning Rate:  0.001
+  ArcFace s:      30.0
+  ArcFace m:      0.5
